@@ -2,6 +2,7 @@
 
 > **在线图文试读中心**：https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/
 >
+> - **【双册超值全家桶 ¥7.9 · 立省 ¥1.9】Claude Code + WorkBuddy 双全彩手册与 9 套模板合集**：https://mbd.pub/o/bread/YZaXk5ZvbQ==
 > - **【开发者必入 ¥4.9】Claude Code 2026 全彩实战手册 + 4 套 CLAUDE.md / MCP 工程模板**：https://mbd.pub/o/bread/YZaXkp5vaw==
 > - **【职场提效 ¥4.9】WorkBuddy 2026 零基础全彩实战手册 + 5 套办公 Skill 模板 + 20 条指令**：https://mbd.pub/o/bread/YZaXkp5vZQ==
 > - **【跨境选品 ¥9.9】Shopify 独立站竞品 243 款全店 SKU 定价真样表 + 一键导 Excel 脚本包**：https://mbd.pub/o/bread/YZaXkp9ybQ==
