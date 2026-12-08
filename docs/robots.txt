@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/sitemap.xml

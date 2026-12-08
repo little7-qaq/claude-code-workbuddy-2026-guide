@@ -9,6 +9,15 @@
 
 本仓库提炼自一线工程与自动化办公实测，专门解决 **Claude Code 烧 Token 太快、上下文越聊越乱、MCP 配置路径报错**，以及 **WorkBuddy 新手不知如何自动化清洗 Excel 多表、整理杂乱文件夹与提炼高管周报** 的核心痛点。
 
+## 本仓库免费开源模板与 Skill 目录（复制即用）
+
+- [`examples/CLAUDE.starter.md`](./examples/CLAUDE.starter.md) — 通用单仓库 `CLAUDE.md` 记忆骨架（中文）
+- [`examples/CLAUDE.fullstack-nextjs.md`](./examples/CLAUDE.fullstack-nextjs.md) — Next.js 15 + TypeScript + Prisma 全栈最小 Diff 规范模板
+- [`examples/mcp.starter.json`](./examples/mcp.starter.json) — 防 `spawn npx ENOENT` 跨平台只读 MCP 配置参考
+- [`skills/claude-token-guard/SKILL.md`](./skills/claude-token-guard/SKILL.md) — 可直接装入 `.claude/skills/` 的省 Token 与单文件测试护栏 Skill
+- [`examples/workbuddy-weekly-report.starter.md`](./examples/workbuddy-weekly-report.starter.md) — WorkBuddy 高管双版本周报自动提炼 Skill
+- [`TROUBLESHOOTING.md`](./TROUBLESHOOTING.md) — Claude Code & MCP 2026 高频报错排障速查表
+
 ---
 
 ## 一、Claude Code 2026 核心避坑干货（前 2 章公开试读）
