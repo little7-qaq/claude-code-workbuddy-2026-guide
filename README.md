@@ -1,11 +1,11 @@
 # Claude Code & WorkBuddy 2026 中文实战避坑指南（附 CLAUDE.md / MCP / 办公 Skill 试读模板）
 
-> **在线图文试读中心**：https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/
->
-> - **【双册超值全家桶 ¥7.9 · 立省 ¥1.9】Claude Code + WorkBuddy 双全彩手册与 9 套模板合集**：https://mbd.pub/o/bread/YZaXk5ZvbQ==
-> - **【开发者必入 ¥4.9】Claude Code 2026 全彩实战手册 + 4 套 CLAUDE.md / MCP 工程模板**：https://mbd.pub/o/bread/YZaXkp5vaw==
-> - **【职场提效 ¥4.9】WorkBuddy 2026 零基础全彩实战手册 + 5 套办公 Skill 模板 + 20 条指令**：https://mbd.pub/o/bread/YZaXkp5vZQ==
-> - **【跨境选品 ¥9.9】Shopify 独立站竞品 243 款全店 SKU 定价真样表 + 一键导 Excel 脚本包**：https://mbd.pub/o/bread/YZaXkp9ybQ==
+| 版本对比 | 本仓开源入门版（`git clone` 试读） | 完整生产级套装（微信/支付宝 24h 自动秒发 ZIP） |
+| :--- | :--- | :--- |
+| **包含内容** | 2 份单文件基础 `CLAUDE.md` 骨架 + 1 个基础 Skill + 4 条常见报错速查 | **双 8 页杂志级全彩排障 PDF + 全套 9 个工程/办公生产级模板**（Monorepo `CLAUDE.md`、严苛 Code Review `review.md`、零报错 `mcp.json`、Excel 多表清洗/合同审校/周报/归档等 5 套完整办公 Skill + 20 条万能指令） |
+| **一键获取** | 直接浏览下方 `examples/` 目录 | 🔥 **[双册全家桶 ¥7.9（省 ¥1.9）](https://mbd.pub/o/bread/YZaXk5ZvbQ==)** ｜ 📘 **[Claude Code 完整版 ¥4.9](https://mbd.pub/o/bread/YZaXkp5vaw==)** ｜ 📗 **[WorkBuddy 完整版 ¥4.9](https://mbd.pub/o/bread/YZaXkp5vZQ==)** ｜ 📊 **[Shopify 竞品 243款真样表+导出脚本 ¥9.9](https://mbd.pub/o/bread/YZaXkp9ybQ==)** |
+
+> **在线图文内页实拍试读**：https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/
 
 本仓库提炼自一线工程与自动化办公实测，专门解决 **Claude Code 烧 Token 太快、上下文越聊越乱、MCP 配置路径报错**，以及 **WorkBuddy 新手不知如何自动化清洗 Excel 多表、整理杂乱文件夹与提炼高管周报** 的核心痛点。
 

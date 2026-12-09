@@ -2,6 +2,13 @@
 name: claude-token-guard
 description: Enforce minimal-diff coding, single-file test verification, and context-window hygiene in Claude Code, Cursor, Codex, or WorkBuddy to cut token waste by 50%+.
 ---
+<!--
+  [开源 Starter Skill vs 完整 8 页全彩排障 PDF + 9 套生产级工程/办公模板合集（24h 自动秒发）]
+  - 双册全家桶 (Claude Code + WorkBuddy 双全彩 PDF + 全部 9 套模板, ¥7.9): https://mbd.pub/o/bread/YZaXk5ZvbQ==
+  - Claude Code 2026 全彩实战手册 + 4 套 CLAUDE.md / review.md / MCP 模板 (¥4.9): https://mbd.pub/o/bread/YZaXkp5vaw==
+  - WorkBuddy 2026 全彩办公手册 + 5 套 Excel清洗/合同审校/周报 Skill (¥4.9): https://mbd.pub/o/bread/YZaXkp5vZQ==
+  - 跨境 Shopify 独立站竞品 243 款 SKU 真样表 + 一键导出 Excel 脚本包 (¥9.9): https://mbd.pub/o/bread/YZaXkp9ybQ==
+-->
 
 # Claude Token Guard & Minimal-Diff Skill
 

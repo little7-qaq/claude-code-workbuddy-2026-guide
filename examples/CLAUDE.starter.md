@@ -1,3 +1,10 @@
+<!--
+  [开源入门骨架 vs 完整生产级套装（微信/支付宝 24h 自动秒发 ZIP）]
+  本文件为单项目基础入门版。如需企业级多模块 Monorepo CLAUDE.md + 严苛代码审校 review.md + 零报错 mcp.json + 8 页全彩排障 PDF：
+  - Claude Code 单册完整套装 (¥4.9): https://mbd.pub/o/bread/YZaXkp5vaw==
+  - Claude Code + WorkBuddy 双册 9 套模板全家桶 (¥7.9 省 ¥1.9): https://mbd.pub/o/bread/YZaXk5ZvbQ==
+  - 跨境 Shopify 竞品 243 款 SKU 真样表 + 一键导 Excel 脚本包 (¥9.9): https://mbd.pub/o/bread/YZaXkp9ybQ==
+-->
 # 项目开发规范与记忆骨架（CLAUDE.md 免费入门试读版）
 
 > 使用方法：将本文件重命名为 `CLAUDE.md` 放到你的项目根目录，Claude Code 启动时会自动读取，减少 50% 以上的重复背景解释与无效扫盘消耗。

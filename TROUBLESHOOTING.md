@@ -1,4 +1,13 @@
+<!--
+  [开源速查版 vs 完整 8 页全彩排障 PDF + 9 套工程/办公模板库（24h 自动秒发）]
+  - 双册全家桶 (Claude Code + WorkBuddy 双全彩 PDF + 9 套模板, ¥7.9): https://mbd.pub/o/bread/YZaXk5ZvbQ==
+  - Claude Code 2026 全彩避坑手册 + 4 套 CLAUDE.md/review.md/MCP 模板 (¥4.9): https://mbd.pub/o/bread/YZaXkp5vaw==
+  - WorkBuddy 2026 零基础全彩手册 + 5 套办公自动化 Skill + 20 条指令 (¥4.9): https://mbd.pub/o/bread/YZaXkp5vZQ==
+  - Shopify 独立站竞品 243 款 SKU 定价真样表 + 本地一键导出 Excel 脚本包 (¥9.9): https://mbd.pub/o/bread/YZaXkp9ybQ==
+-->
 # Claude Code & MCP 2026 高频报错与排障速查表（Troubleshooting）
+
+> **提示**：本页为 4 项高频报错精简速查；需完整 **8 页全彩排障手册 PDF + 企业级 Monorepo `CLAUDE.md` + 上线前严苛审校 `review.md` + 零报错 `mcp.json`** 可直接获取 **[Claude Code 完整版 (¥4.9)](https://mbd.pub/o/bread/YZaXkp5vaw==)** 或 **[双册 9 套模板全家桶 (¥7.9)](https://mbd.pub/o/bread/YZaXk5ZvbQ==)**。
 
 ## 1. `Error: spawn npx ENOENT`（MCP Server 启动失败）
 - **根因**：使用 `nvm` / `fnm` / `volta` 管理 Node.js 时，GUI 客户端或非交互子进程未加载 `~/.zshrc`，找不到 `npx`。

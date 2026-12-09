@@ -1,3 +1,10 @@
+<!--
+  [开源单模板试读 vs 完整 5 套办公 Skill + 8 页全彩手册（24h 自动秒发）]
+  本文件为第 1 套入门试读版；获取完整 5 套办公自动化 Skill（周报提炼 + Excel多表清洗汇总 + 合同风险审校 + 杂乱文件夹归档 + 会议纪要转行动表）+ 20 条万能指令 + 8 页全彩 PDF：
+  - WorkBuddy 单册完整套装 (¥4.9): https://mbd.pub/o/bread/YZaXkp5vZQ==
+  - Claude Code + WorkBuddy 双册 9 套模板全家桶 (¥7.9 省 ¥1.9): https://mbd.pub/o/bread/YZaXk5ZvbQ==
+  - 跨境 Shopify 竞品 243 款 SKU 真样表 + 一键导 Excel 脚本包 (¥9.9): https://mbd.pub/o/bread/YZaXkp9ybQ==
+-->
 # 职场周报/日报自动提炼 Skill（WorkBuddy 免费入门试读版）
 
 > 使用方法：把本周零散的工作文档、聊天记录导出或会议草稿放进同一文件夹，将本规则粘贴或挂载为 WorkBuddy 自定义 Skill，10 秒直出高管视角周报。
