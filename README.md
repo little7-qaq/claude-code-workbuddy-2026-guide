@@ -3,7 +3,7 @@
 | 版本对比 | 本仓开源入门版（`git clone` 试读） | 完整生产级套装（微信/支付宝 24h 自动秒发 ZIP） |
 | :--- | :--- | :--- |
 | **包含内容** | 2 份单文件基础 `CLAUDE.md` 骨架 + 1 个基础 Skill + 4 条常见报错速查 | **双 8 页杂志级全彩排障 PDF + 全套 9 个工程/办公生产级模板**（Monorepo `CLAUDE.md`、严苛 Code Review `review.md`、零报错 `mcp.json`、Excel 多表清洗/合同审校/周报/归档等 5 套完整办公 Skill + 20 条万能指令） |
-| **一键获取** | 直接浏览下方 `examples/` 目录 | 🔥 **[双册全家桶 ¥7.9（省 ¥1.9）](https://mbd.pub/o/bread/YZaXk5ZvbQ==)** ｜ 📘 **[Claude Code 完整版 ¥4.9](https://mbd.pub/o/bread/YZaXkp5vaw==)** ｜ 📗 **[WorkBuddy 完整版 ¥4.9](https://mbd.pub/o/bread/YZaXkp5vZQ==)** ｜ 📊 **[Shopify 竞品 243款真样表+导出脚本 ¥9.9](https://mbd.pub/o/bread/YZaXkp9ybQ==)** |
+| **一键获取** | 直接浏览下方 `examples/` 目录 | 🔥 **[双册全家桶 ¥7.9（省 ¥1.9）](https://mbd.pub/o/bread/YZaXk5ZvbQ==)** ｜ 📘 **[Claude Code 完整版 ¥4.9](https://mbd.pub/o/bread/YZaXkp5vaw==)** ｜ 📗 **[WorkBuddy 完整版 ¥4.9](https://mbd.pub/o/bread/YZaXkp5vZQ==)** ｜ 📊 **[Shopify 243款样表+脚本 ¥9.9](https://mbd.pub/o/bread/YZaXkp9ybQ==)** ｜ 📱 **[App Store 差评导Excel包 ¥9.9](https://mbd.pub/o/bread/YZaXk51vZg==)** |
 
 > **在线图文内页实拍试读**：https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/ · **最新实测表**：[1 个 $20 Claude Pro 顶 4 个用：20 项 Token 暴烧根因对照表](https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/samples/claude-pro-token-burn-diagnostic.html)
 
@@ -64,7 +64,8 @@
 | **#1** | AI 程序员 / Cursor & Claude 用户 | **Claude Code 2026 实战避坑与效率翻倍全彩手册**（8 页高清 PDF + 4 套 `CLAUDE.md`/Skill/MCP 模板） | **[¥4.9 自动发货](https://mbd.pub/o/bread/YZaXkp5vaw==)** |
 | **#2** | 职场办公 / 运营 / 财务 / 行政 | **WorkBuddy 2026 零基础从入门到精通全彩手册**（8 页高清 PDF + 5 套办公 Skill + 20 条万能指令） | **[¥4.9 自动发货](https://mbd.pub/o/bread/YZaXkp5vZQ==)** |
 | **#3** | 跨境电商 / Shopify 选品运营 | **跨境 Shopify 竞品全店 SKU 定价与折扣清洗实战包**（243 款真样表 CSV + 本地一键导出脚本） | **[¥9.9 自动发货](https://mbd.pub/o/bread/YZaXkp9ybQ==)** |
-| **#4** | 出海品牌 / 独立站 SEO 负责人 | **GeoFix Studio v1.0 独立站 AI 收录（`/llms.txt`）与欧盟无障碍自检修复工具箱** | **[¥39.9 自动发货](https://mbd.pub/o/bread/YZaWm5hpaA==)** |
+| **#4** | 产品经理 / 出海 App / ASO 运营 | **苹果 App Store 竞品差评批量导出 Excel 与版本痛点清洗包**（3 套真样表 + 150 国一键抓取脚本） | **[¥9.9 自动发货](https://mbd.pub/o/bread/YZaXk51vZg==)** |
+| **#5** | 出海品牌 / 独立站 SEO 负责人 | **GeoFix Studio v1.0 独立站 AI 收录（`/llms.txt`）与欧盟无障碍自检修复工具箱** | **[¥39.9 自动发货](https://mbd.pub/o/bread/YZaWm5hpaA==)** |
 
 ## License
 MIT（本仓库公开试读模板可自由用于个人与商业项目开发）

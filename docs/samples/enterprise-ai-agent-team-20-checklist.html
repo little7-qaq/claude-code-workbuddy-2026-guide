@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>传统企业新设 AI Agent / MCP 应用开发组：前 90 天建组预算、工程规范与出政绩 20 项落地清单 — GeoFix Labs</title>
+  <meta name="description" content="专为非软件母公司下设 AI 应用开发组负责人整理：从 CLAUDE.md 团队规范、MCP 只读安全红线、HC 招聘画像到业务部门 5 套快速出政绩办公 Skill 全景落地表。" />
+  <style>
+    body { font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif; background:#f8fafc; color:#0f172a; margin:0; padding:26px 16px 60px; line-height:1.55; }
+    .wrap { max-width:1200px; margin:0 auto; }
+    .top { background:#0f172a; color:#fff; padding:22px 26px; border-radius:14px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px; margin-bottom:18px; }
+    .btn { background:#f59e0b; color:#1a1002; text-decoration:none; padding:11px 18px; border-radius:9px; font-weight:800; font-size:14px; display:inline-block; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:14px; margin-bottom:20px; }
+    .card { background:#fff; border:1px solid #cbd5e1; border-radius:10px; padding:16px 18px; box-shadow:0 2px 8px rgba(0,0,0,.03); }
+    .card h3 { margin:0 0 8px; font-size:15px; color:#0f172a; }
+    .card p { margin:0; font-size:13.5px; color:#334155; }
+    .tbl { background:#fff; border:1px solid #cbd5e1; border-radius:12px; overflow-x:auto; box-shadow:0 4px 16px rgba(0,0,0,.05); }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { padding:10px 11px; border-bottom:1px solid #e2e8f0; text-align:left; vertical-align:top; }
+    th { background:#f1f5f9; font-weight:800; white-space:nowrap; }
+    .cta { margin-top:22px; background:linear-gradient(135deg,#fffbeb,#ecfdf5); border:2px solid #f59e0b; border-radius:14px; padding:20px 24px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div style="font-size:12px;color:#fcd34d;">企业 AI 应用开发组 / Agent &amp; MCP 团队筹建实战指南 · 附全套 9 个开箱即用工程与办公模板</div>
+        <div style="font-size:20px;font-weight:800;margin-top:4px;">传统母公司新设 AI 应用组：前 90 天稳拿政绩与工程防坑 20 项执行清单</div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a class="btn" href="https://mbd.pub/o/bread/YZaXk5ZvbQ==" target="_blank" rel="noopener">一键获取团队 9 套模板+双全彩手册全家桶 (¥7.9 秒发) &rarr;</a>
+        <a class="btn" style="background:#10b981;color:#022c22;" href="https://github.com/little7-qaq/claude-code-workbuddy-2026-guide" target="_blank" rel="noopener">GitHub 免费入门模板试读</a>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>1. 向上交差铁律：先给母公司出「看得见的省工时」</h3>
+        <p>传统母公司领导不看底层框架，第 2 周先把财务 Excel 合并清洗、合同初筛、高管周报提炼做成现成 Skill 给业务部门用起来，立项预算秒批。</p>
+      </div>
+      <div class="card">
+        <h3>2. 招人(HC)铁律：别招纯炼丹算法，招懂业务的全栈</h3>
+        <p>配套软件公司搞 Agentic 化核心是「把老桌面软件接口原子化成 3~5 个干净只读/受控 MCP Tool」，全栈+工程化提示词护栏性价比远超算法岗。</p>
+      </div>
+      <div class="card">
+        <h3>3. 团队防崩铁律：第一天就锁死 CLAUDE.md 与只读权限</h3>
+        <p>新招成员用 AI 改老桌面软件代码最怕乱改无关模块和误写生产库，统一配好根目录 <code>CLAUDE.md</code>、<code>review.md</code> 与只读 <code>mcp.json</code> 直接省掉 80% 返工。</p>
+      </div>
+    </div>
+
+    <div class="tbl">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>阶段与模块</th>
+            <th>核心筹建动作</th>
+            <th>不提前准备必踩的企业级大坑</th>
+            <th>直接可落地的标准解法</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+      <td><strong>1</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第1周 · 研发底座</span></td>
+      <td><strong>项目根目录统一 CLAUDE.md 记忆规范</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">新人/Agent 盲改老桌面软件架构引发回归事故</td>
+      <td style="color:#0f172a;font-size:12.5px;">控制在 150 行内：写清模块边界、单文件测试命令与禁改目录</td>
+    </tr><tr>
+      <td><strong>2</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第1周 · 权限红线</span></td>
+      <td><strong>MCP Server 数据库只读连接串隔离</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">Agent 调 MCP 误跑 UPDATE/DELETE 污染业务真库</td>
+      <td style="color:#0f172a;font-size:12.5px;">mcp.json 默认强制挂载 readonly_user，写操作走独立审批 API</td>
+    </tr><tr>
+      <td><strong>3</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第1周 · 环境防坑</span></td>
+      <td><strong>解决 Windows/Mac 多端 spawn npx ENOENT</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">团队成员 NVM/Node 路径不一导致 MCP 启动全挂</td>
+      <td style="color:#0f172a;font-size:12.5px;">标准 mcp.json 模板显式注入绝对路径与跨平台 PATH</td>
+    </tr><tr>
+      <td><strong>4</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第1周 · 成本预算</span></td>
+      <td><strong>单人 Token 消耗定额与 60% /clear 纪律</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">月底 API 账单失控被财务追责</td>
+      <td style="color:#0f172a;font-size:12.5px;">挂载 claude-token-guard Skill，禁止单会话死扛超 60% 上下文</td>
+    </tr><tr>
+      <td><strong>5</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第2周 · 快速政绩1</span></td>
+      <td><strong>母公司周报/月报一键双版本提炼 Skill</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">非软件母公司领导看不懂纯技术汇报</td>
+      <td style="color:#0f172a;font-size:12.5px;">用 WorkBuddy 周报 Skill 10 秒出齐归档版 + 150字企微高管简报</td>
+    </tr><tr>
+      <td><strong>6</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第2周 · 快速政绩2</span></td>
+      <td><strong>业务部门多张脏数据 Excel 自动合并清洗</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">财务/运营每周花半天手工 VLOOKUP 对表</td>
+      <td style="color:#0f172a;font-size:12.5px;">部署 Excel 清洗汇总 Skill，表头映射+去重直出 UTF-8 干净表</td>
+    </tr><tr>
+      <td><strong>7</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第2周 · 快速政绩3</span></td>
+      <td><strong>配套业务合同/采购单 PDF 风险条款初筛</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">法务/行政逐页看免责与违约金漏项</td>
+      <td style="color:#0f172a;font-size:12.5px;">部署合同风险审校 Skill，自动标红异常账期与权责不对等条款</td>
+    </tr><tr>
+      <td><strong>8</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第2周 · 桌面软件改造</span></td>
+      <td><strong>把老桌面软件操作封装为 3~5 个原子 MCP Tool</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">一口气暴露 30 个底层接口撑爆模型上下文</td>
+      <td style="color:#0f172a;font-size:12.5px;">每个 MCP Server 严控 ≤5 个高内聚 Tool，附清晰 JSON Schema</td>
+    </tr><tr>
+      <td><strong>9</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第3周 · 质量门禁</span></td>
+      <td><strong>代码合入前强制跑 review.md 严苛自审指令</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">Vibe Coding 产出代码夹带硬编码密钥与空指针</td>
+      <td style="color:#0f172a;font-size:12.5px;">PR 提交前一键执行 review.md 排查安全、并发与边界异常</td>
+    </tr><tr>
+      <td><strong>10</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第3周 · 最小改动</span></td>
+      <td><strong>老代码重构遵守 Minimal-Diff 最小变更铁律</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">Agent 顺手重排几百行旧代码导致无法 Code Review</td>
+      <td style="color:#0f172a;font-size:12.5px;">在 CLAUDE.md 与 Skill 双重锁死：严禁格式化无关历史代码</td>
+    </tr><tr>
+      <td><strong>11</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第3周 · 招聘画像(HC)</span></td>
+      <td><strong>优先招「懂业务拆解的全栈」而非纯算法岗</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">招来炼丹算法工程师在企业应用组无用武之地</td>
+      <td style="color:#0f172a;font-size:12.5px;">笔试直接考：1 小时内用 Claude Code + MCP 跑通真实业务闭环</td>
+    </tr><tr>
+      <td><strong>12</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第3周 · 预算申报口径</span></td>
+      <td><strong>预算分「API 算力池 + 席位工具 + 业务省工时 ROI」</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">只报技术采购费被传统母公司领导砍预算</td>
+      <td style="color:#0f172a;font-size:12.5px;">按替代人工工时算账（如每月省业务部门 120 小时对表/审单工时）</td>
+    </tr><tr>
+      <td><strong>13</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第4周 · 知识沉淀</span></td>
+      <td><strong>会议纪要一键转责任人×截止日行动表 Skill</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">跨部门需求会开完没人跟进落地</td>
+      <td style="color:#0f172a;font-size:12.5px;">录音转写稿拖入文件夹自动生成带 Owner 与 DDL 的追踪表</td>
+    </tr><tr>
+      <td><strong>14</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第4周 · 文件治理</span></td>
+      <td><strong>公共共享盘/桌面杂乱交付物智能归档 Skill</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">项目文档散落微信群找半天</td>
+      <td style="color:#0f172a;font-size:12.5px;">按日期+项目代号+文件类型自动重命名归档并输出索引清单</td>
+    </tr><tr>
+      <td><strong>15</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第2月 · 接口契约</span></td>
+      <td><strong>MCP Tool 返回结构化摘要而非万行原始 JSON</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">接口返回大段日志直接把 Agent 上下文塞满死机</td>
+      <td style="color:#0f172a;font-size:12.5px;">服务端先做分页与字段裁剪，单次 Tool 返回严控 <4KB</td>
+    </tr><tr>
+      <td><strong>16</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第2月 · 评测基线</span></td>
+      <td><strong>建 20 条母公司真实业务 Golden Test 用例集</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">每次换模型（DeepSeek/Claude）不知道效果涨跌</td>
+      <td style="color:#0f172a;font-size:12.5px;">每次升级提示词或模型前自动跑 20 条黄金用例对比准确率</td>
+    </tr><tr>
+      <td><strong>17</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第2月 · 异常兜底</span></td>
+      <td><strong>Agent 连续 2 次调用失败强制降级人工确认</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">死循环重试外部接口把配额刷穿</td>
+      <td style="color:#0f172a;font-size:12.5px;">设置 maxRetries=2 与明确错误码透传，拒绝静默吞错</td>
+    </tr><tr>
+      <td><strong>18</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第2月 · 隐私脱敏</span></td>
+      <td><strong>敏感客户手机号/金额进大模型前本地掩码</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">传统企业最忌讳核心经营明细外发公网 API</td>
+      <td style="color:#0f172a;font-size:12.5px;">本地脚本先做字段聚合/脱敏，只把汇总统计喂给大模型写结论</td>
+    </tr><tr>
+      <td><strong>19</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第3月 · 内部推广</span></td>
+      <td><strong>给业务骨干发「20 条傻瓜式万能指令卡」</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">做出的 Agent 工具业务同事不会写提示词懒得用</td>
+      <td style="color:#0f172a;font-size:12.5px;">按行政/财务/运营场景配好填空式指令模板，复制即出结果</td>
+    </tr><tr>
+      <td><strong>20</strong></td>
+      <td style="white-space:nowrap;"><span style="background:#dbeafe;color:#1e40af;padding:2px 7px;border-radius:5px;font-weight:700;font-size:12px;">第3月 · 季度述职</span></td>
+      <td><strong>用「3 个投产 MCP + 5 套业务提效 Skill」交卷</strong></td>
+      <td style="color:#b91c1c;font-size:12.5px;">纯讲架构听不懂、纯做杂活没壁垒</td>
+      <td style="color:#0f172a;font-size:12.5px;">研发侧有标准 CLAUDE.md/MCP 工程底座，业务侧有可量化省时成果</td>
+    </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="cta">
+      <div style="max-width:740px;">
+        <div style="font-size:16px;font-weight:800;color:#78350f;margin-bottom:4px;">直接把现成规范发给新招的组员用，省下两周摸索写文档时间：</div>
+        <div style="font-size:13.5px;color:#334155;"><strong>《Claude Code + WorkBuddy 2026 双全彩手册与 9 套生产级模板合集》（¥7.9 微信/支付宝 24h 自动秒发）</strong>：内含研发侧 4 套工程模板（多模块 <code>CLAUDE.md</code> / 上线审校 <code>review.md</code> / 跨平台 <code>mcp.json</code> / Token 防爆卡）+ 业务侧 5 套办公自动化 Skill 源文件 + 20 条万能指令。</div>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a class="btn" href="https://mbd.pub/o/bread/YZaXk5ZvbQ==" target="_blank" rel="noopener">双册 9 套模板全家桶 ¥7.9 &rarr;</a>
+        <a class="btn" style="background:#0f172a;color:#fff;" href="https://mbd.pub/o/bread/YZaXkp5vaw==" target="_blank" rel="noopener">仅研发侧 Claude Code 包 ¥4.9</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
