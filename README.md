@@ -5,7 +5,7 @@
 | **包含内容** | 2 份单文件基础 `CLAUDE.md` 骨架 + 1 个基础 Skill + 4 条常见报错速查 | **双 8 页杂志级全彩排障 PDF + 全套 9 个工程/办公生产级模板**（Monorepo `CLAUDE.md`、严苛 Code Review `review.md`、零报错 `mcp.json`、Excel 多表清洗/合同审校/周报/归档等 5 套完整办公 Skill + 20 条万能指令） |
 | **一键获取** | 直接浏览下方 `examples/` 目录 | 🔥 **[双册全家桶 ¥7.9（省 ¥1.9）](https://mbd.pub/o/bread/YZaXk5ZvbQ==)** ｜ 📘 **[Claude Code 完整版 ¥4.9](https://mbd.pub/o/bread/YZaXkp5vaw==)** ｜ 📗 **[WorkBuddy 完整版 ¥4.9](https://mbd.pub/o/bread/YZaXkp5vZQ==)** ｜ 📊 **[Shopify 243款样表+脚本 ¥9.9](https://mbd.pub/o/bread/YZaXkp9ybQ==)** ｜ 📱 **[App Store 差评导Excel包 ¥9.9](https://mbd.pub/o/bread/YZaXk51vZg==)** |
 
-> **在线图文内页实拍试读**：https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/ · **最新实测表**：[1 个 $20 Claude Pro 顶 4 个用：20 项 Token 暴烧根因对照表](https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/samples/claude-pro-token-burn-diagnostic.html)
+> **在线图文内页实拍试读**：https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/ · **最新实测表**：[1 个 $20 Claude Pro 顶 4 个用：20 项 Token 暴烧根因对照表](https://little7-qaq.github.io/claude-code-workbuddy-2026-guide/samples/claude-pro-token-burn-diagnostic.html) · [跨境 Shopify 美区 $20–$40 手机壳 250 款 Shop 冷启动真表](https://little7-qaq.github.io/shopify-store-intelligence-scraper/samples/us-phonecase-velvetcaviar-250-sku-teardown.html)
 
 本仓库提炼自一线工程与自动化办公实测，专门解决 **Claude Code 烧 Token 太快、上下文越聊越乱、MCP 配置路径报错**，以及 **WorkBuddy 新手不知如何自动化清洗 Excel 多表、整理杂乱文件夹与提炼高管周报** 的核心痛点。
 
